@@ -1,0 +1,20 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+random_color = random.choice(colors)
+print("Random color: ", random_color)
+
+favorite_numbers = [7, 12, 3, 9, 20]
+random_number = random.choice(favorite_numbers)
+print("Random favorite number: ", random_number)
+
+dice_rolls = []
+for _ in range(2):
+    dice_result = random.randint(1, 6)
+    dice_rolls.append(dice_result)
+print("Dice rolls: ", dice_rolls)
+
+random_password = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz1234567890', k=8))
+print("Random password: ", random_password)
+```
